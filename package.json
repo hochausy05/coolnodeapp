@@ -1,0 +1,1 @@
+{"name":"coolnodeapp","version":"1.0.0","description":"node app ","keywords":["432005"],"homepage":"","repository":{"type":"git","url":""},"license":"ISC","author":"hochausy05","type":"commonjs","main":"app.js","scripts":{"start":"node app.js"}}
